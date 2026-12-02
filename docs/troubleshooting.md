@@ -10,6 +10,8 @@
 | Claude API: "no credentials found" / `401` | Check `ANTHROPIC_API_KEY` in `.env.local` and restart |
 | Copilot: "Not signed in" | `npx @github/copilot` → `/login`, or set `COPILOT_GITHUB_TOKEN`; then reload the page |
 | Copilot: model error | Pick a model from the Model suggestions — they're the ones your plan includes |
+| Cursor: "Not signed in" / "Sign-in expired" | Run `npm run cursor:login`, or set `CURSOR_API_KEY`; then reload the page |
+| Cursor: model error | Pick a model from the Model suggestions — they're the ones your plan includes |
 | OpenAI: `401` / missing key | Check `OPENAI_API_KEY` in `.env.local` and restart |
 | Output is cut off or ignores the input (Ollama) | Raise `OLLAMA_NUM_CTX`, or use a larger model |
 | Very slow generation | Expected on CPU-only machines with local models; try a smaller model or a cloud provider |

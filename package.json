@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev -H 127.0.0.1",
     "build": "next build",
+    "cursor:login": "node scripts/cursor-login.mjs",
     "start": "next start",
     "desktop": "node scripts/run-desktop.mjs",
     "desktop:shortcut": "node scripts/create-desktop-shortcut.mjs",
@@ -14,6 +15,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.128.0",
+    "@cursor/sdk": "^1.5.3",
     "@github/copilot-sdk": "^1.0.14",
     "@tailwindcss/typography": "^0.5.19",
     "mermaid": "^12.3.0",

@@ -1,6 +1,7 @@
 import { generateWithClaude, listClaudeModels } from "./claude";
 import { generateWithClaudeCode, listClaudeCodeModels } from "./claude-code";
 import { generateWithCopilot, listCopilotModels } from "./copilot";
+import { generateWithCursor, listCursorModels } from "./cursor";
 import { generateWithOllama, listOllamaModels } from "./ollama";
 import { generateWithOpenAi, listOpenAiModels } from "./openai";
 import { isLlmProvider, type GenerateMarkdownInput, type LlmProvider, type ProviderModels } from "./types";
@@ -22,6 +23,8 @@ export async function generateMarkdown(input: GenerateMarkdownInput): Promise<st
 			return generateWithClaude(args);
 		case "copilot":
 			return generateWithCopilot(args);
+		case "cursor":
+			return generateWithCursor(args);
 		case "openai":
 			return generateWithOpenAi(args);
 		case "ollama":
@@ -37,6 +40,8 @@ export async function listModels(provider: LlmProvider): Promise<ProviderModels>
 			return listClaudeModels();
 		case "copilot":
 			return listCopilotModels();
+		case "cursor":
+			return listCursorModels();
 		case "openai":
 			return listOpenAiModels();
 		case "ollama":

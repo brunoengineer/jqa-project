@@ -28,8 +28,8 @@ export function ModelBar(props: {
 		};
 	}, [props.provider]);
 
-	// Ollama and Copilot report the exact models you can use; flag a mismatch.
-	const listIsExhaustive = props.provider === "ollama" || props.provider === "copilot";
+	// Ollama, Copilot, and Cursor report the exact models you can use; flag a mismatch.
+	const listIsExhaustive = ["ollama", "copilot", "cursor"].includes(props.provider);
 	const modelMissing =
 		listIsExhaustive && current?.available && current.models.length > 0 && !current.models.includes(props.model.trim());
 

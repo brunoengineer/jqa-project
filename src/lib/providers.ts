@@ -13,6 +13,7 @@ export const providers: ProviderInfo[] = [
 	{ id: "ollama", label: "Ollama", defaultModel: "llama3.1", hint: "Local models, free and private" },
 	{ id: "claude-code", label: "Claude", defaultModel: "opus", hint: "Your Claude plan (via Claude Code)" },
 	{ id: "copilot", label: "Copilot", defaultModel: "gpt-5", hint: "Your GitHub Copilot plan" },
+	{ id: "cursor", label: "Cursor", defaultModel: "composer-2.5", hint: "Your Cursor plan" },
 	{ id: "claude", label: "Claude API", defaultModel: "claude-opus-5", hint: "Anthropic API key (pay per use)" },
 	{ id: "openai", label: "OpenAI", defaultModel: "gpt-4.1-mini", hint: "OpenAI API key (pay per use)" },
 ];

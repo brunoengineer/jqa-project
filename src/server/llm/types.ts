@@ -1,5 +1,5 @@
 // "claude-code" = Claude plan via the Claude Code CLI; "claude" = Anthropic API key.
-export const llmProviders = ["ollama", "claude-code", "copilot", "claude", "openai"] as const;
+export const llmProviders = ["ollama", "claude-code", "copilot", "cursor", "claude", "openai"] as const;
 
 export type LlmProvider = (typeof llmProviders)[number];
 

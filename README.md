@@ -2,13 +2,13 @@
 
 Turn short descriptions, tickets, and diffs into well-structured QA documents: bug reports, test plans, test cases, PR reviews, and more.
 
-It runs on your own computer, with no accounts and no database. Use free local models (**Ollama**), your existing **Claude** or **GitHub Copilot** plan, or an API key.
+It runs on your own computer, with no accounts and no database. Use free local models (**Ollama**), your existing **Claude**, **GitHub Copilot**, or **Cursor** plan, or an API key.
 
 ![QA Lobby home page with a list of projects](docs/banner.jpg)
 
 ## Install
 
-You need [Node.js](https://nodejs.org) **22.12 or newer**.
+You need [Node.js](https://nodejs.org) **22.13 or newer**.
 
 ```powershell
 git clone https://github.com/brunoengineer/jqa-project.git
@@ -23,6 +23,7 @@ Then set up **one** AI provider:
 | **Ollama** (default) | Free, local | Install [Ollama](https://ollama.com), then run `ollama pull llama3.1` |
 | **Claude** | Your Claude plan | Sign in to Claude Code (the VS Code extension is enough) |
 | **Copilot** | Your Copilot plan | Run `npx @github/copilot`, type `/login`, then quit |
+| **Cursor** | Your Cursor plan | Run `npm run cursor:login` and sign in in the browser |
 | **Claude API** / **OpenAI** | Pay per use | Run `copy .env.example .env.local` and add your API key to `.env.local` |
 
 More options: [Providers](docs/providers.md).

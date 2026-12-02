@@ -40,7 +40,7 @@ export default async function ProjectsPage() {
 					</h1>
 					<p className="max-w-xl text-muted">
 						Generate bug tickets, test plans, coverage analyses and more with {agentCount} QA agents — using
-						Ollama locally, or Claude and Copilot when you need more power.
+						Ollama locally, or Claude, Copilot and Cursor when you need more power.
 					</p>
 					<div className="flex flex-wrap gap-2 pt-1">
 						<span className="chip">{projects.length} projects</span>

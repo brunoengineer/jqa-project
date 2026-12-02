@@ -54,6 +54,21 @@ Uses the official [`@github/copilot-sdk`](https://github.com/github/copilot-sdk)
 
 Choose **Copilot** in the form; the status line shows `Signed in as <login>` and the Model field lists the models your plan includes. Each generation runs in a short-lived session with **all tools disabled**, using the agent prompt as the full system message. The session is deleted afterwards, so it doesn't clutter your Copilot CLI history.
 
+## Cursor (your plan)
+
+Uses the official [`@cursor/sdk`](https://www.npmjs.com/package/@cursor/sdk) with your own Cursor account. Generations count against **your Cursor plan**. Signing in to the Cursor editor isn't enough, because the SDK doesn't read the editor's login. Sign in **once**, in either of two ways:
+
+- **Browser:** run `npm run cursor:login`. This creates an API key named "QA Lobby" on your account, valid for 90 days, and saves it in `~/.cursor/sdk/auth.json`. Run it again when it expires. To sign out, run `npm run cursor:login -- --logout`; to revoke the key itself, delete it in your Cursor dashboard.
+- **API key:** create a user API key in your [dashboard](https://grok.com/dashboard/api-keys) (Cursor's dashboard and docs have moved to grok.com) and add it to `.env.local`:
+
+  ```ini
+  CURSOR_API_KEY=...
+  ```
+
+Choose **Cursor** in the form; the status line shows `Your Cursor plan · <email>` and the Model field lists the models your plan includes. The default is `composer-2.5`.
+
+Each generation is a short-lived local agent with **all tools disabled** and no access to your files, rules, or MCP servers on this machine. Its local history is deleted afterwards. Cursor only lets approved accounts replace its system prompt, so the agent prompt is sent at the start of the message instead. Rules saved in your Cursor account or team may still apply.
+
 ## OpenAI
 
 ```ini
@@ -68,6 +83,7 @@ OPENAI_API_KEY=sk-...
 | `CLAUDE_CODE_PATH` | auto-detected | Path to the Claude Code executable (Claude plan provider) |
 | `ANTHROPIC_API_KEY` | — | Claude API key (pay per use; never passed to Claude Code) |
 | `COPILOT_GITHUB_TOKEN` | — | Copilot token (not needed after `/login`) |
+| `CURSOR_API_KEY` | — | Cursor API key (not needed after `npm run cursor:login`) |
 | `OPENAI_API_KEY` | — | OpenAI API key |
 | `OPENAI_BASE_URL` | `https://api.openai.com/v1` | OpenAI-compatible base URL |
 | `OLLAMA_BASE_URL` | `http://localhost:11434` | Ollama server |
