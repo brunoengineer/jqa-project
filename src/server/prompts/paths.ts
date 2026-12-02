@@ -18,7 +18,7 @@ export function getPromptPath(taskId: string): string {
 }
 
 export function getDefaultPromptsDir(): string {
-	// Versioned defaults live in qa-lobby/prompts
+	// Versioned defaults live in prompts/
 	return path.join(process.cwd(), "prompts");
 }
 

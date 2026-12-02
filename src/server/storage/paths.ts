@@ -1,7 +1,7 @@
 import path from "node:path";
 
 export function getDataRoot(): string {
-	// In Next.js, server-side code runs with cwd at the app root (qa-lobby).
+	// In Next.js, server-side code runs with cwd at the app root (the repository root).
 	return path.join(process.cwd(), "data");
 }
 

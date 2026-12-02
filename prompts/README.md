@@ -5,7 +5,7 @@ Default, versioned instructions for each QA Lobby agent, one file per agent id (
 **Don't edit these by hand.** They are generated from [qa-agent-hub](https://github.com/brunoengineer/qa-agent-hub):
 
 ```powershell
-npm run sync:agents                       # expects ../../qa-agent-hub
+npm run sync:agents                       # expects ../qa-agent-hub
 npm run sync:agents -- --hub C:\path\to\qa-agent-hub
 ```
 

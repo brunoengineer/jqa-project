@@ -3,7 +3,7 @@
 //
 // Source of truth: <hub>/.claude/commands/<agent>.md + <hub>/.claude/CLAUDE.md
 // Usage: npm run sync:agents [-- --hub <path-to-qa-agent-hub>]
-//        (or set QA_AGENT_HUB_PATH; default: ../../qa-agent-hub)
+//        (or set QA_AGENT_HUB_PATH; default: ../qa-agent-hub)
 //
 // Each generated prompt = the agent's role line + the shared guidance sections
 // it references + its task/output sections. Sections that only make sense in an
@@ -150,7 +150,7 @@ async function main() {
 	const appRoot = process.cwd();
 	const hub = path.resolve(
 		appRoot,
-		parseArgs(process.argv) ?? process.env.QA_AGENT_HUB_PATH ?? path.join("..", "..", "qa-agent-hub"),
+		parseArgs(process.argv) ?? process.env.QA_AGENT_HUB_PATH ?? path.join("..", "qa-agent-hub"),
 	);
 	const claudeDir = path.join(hub, ".claude");
 
