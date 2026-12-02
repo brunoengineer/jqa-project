@@ -4,6 +4,8 @@ Turn short descriptions, tickets, and diffs into well-structured QA documents: b
 
 It runs on your own computer, with no accounts and no database. Use free local models (**Ollama**), your existing **Claude** or **GitHub Copilot** plan, or an API key.
 
+![QA Lobby home page with a list of projects](docs/banner.jpg)
+
 ## Install
 
 You need [Node.js](https://nodejs.org) **22.12 or newer**.
